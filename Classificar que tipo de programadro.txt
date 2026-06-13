@@ -1,0 +1,29 @@
+Classificar que tipo de programadro você é 
+
+    import java.util.Scanner;
+    
+ public class Exercicio {
+     public static void main(String [] args) {
+     Scanner sc = new Scanner(System.in);
+     
+
+     
+     System.out.println("Quanto tempo de carreira na progamação você tem?");
+       int tempo = sc.nextInt();
+       
+       if(tempo<= 2) {
+       System.out.println("Você é um Junior");
+     
+     } else if ( tempo<= 5){
+    System.out.println("Você é um senior"); 
+    
+ } else if ( tempo<= 9){
+    System.out.println("Você é um especialista");
+    
+     } else {
+    System.out.println("Você é um master");
+    
+    }
+    sc.close();
+    }
+    }
